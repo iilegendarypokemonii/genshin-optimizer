@@ -1,6 +1,6 @@
 [package]
 name = "genshin-optimizer-desktop"
-version = "0.4.12"
+version = "0.4.13"
 description = "Desktop shell for Genshin Optimizer"
 authors = ["iilegendarypokemonii"]
 edition = "2021"
@@ -13,7 +13,7 @@ crate-type = ["staticlib", "cdylib", "rlib"]
 tauri-build = { version = "2", features = [] }
 
 [dependencies]
-irminsul-core = { git = "https://github.com/iilegendarypokemonii/irminsul", rev = "77f0a2291a8f64c17d072b968576e1ee4448942e", features = ["fixtures"] }
+irminsul-core = { git = "https://github.com/iilegendarypokemonii/irminsul", rev = "e3ee0e3681ecf52d8e18aafe4ebbf991743e1d9c", features = ["fixtures"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 tauri = { version = "2", features = [] }
