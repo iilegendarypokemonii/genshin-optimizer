@@ -1531,7 +1531,7 @@ dependencies = [
 
 [[package]]
 name = "genshin-optimizer-desktop"
-version = "0.4.13"
+version = "0.4.14"
 dependencies = [
  "irminsul-core",
  "regex",
