@@ -487,11 +487,6 @@ export const data = dataObjForCharacterSheet(key, dmgFormulas, {
   },
 })
 
-const formStates = {
-  guard: ct.ch('form.guard'),
-  cleaner: ct.ch('form.cleaner'),
-}
-
 const sheet: TalentSheet = {
   auto: ct.talentTem('auto', [
     {
@@ -616,14 +611,14 @@ const sheet: TalentSheet = {
       path: condFormPath,
       value: condForm,
       teamBuff: true,
-      name: ct.ch('formCond'),
+      name: st('afterUse.skill'),
       states: {
         guard: {
-          name: formStates.guard,
+          name: ct.ch('form.guard'),
           fields: [{ text: ct.ch('formDesc.guard') }],
         },
         cleaner: {
-          name: formStates.cleaner,
+          name: ct.ch('form.cleaner'),
           fields: [{ text: ct.ch('formDesc.cleaner') }],
         },
       },
@@ -713,7 +708,7 @@ const sheet: TalentSheet = {
   ]),
 
   passive1: ct.talentTem('passive1', [
-    ct.fieldsTem('passive1', {
+    ct.headerTem('passive1', {
       teamBuff: true,
       canShow: equal(condAnchor, 'on', 1),
       fields: [
@@ -828,7 +823,7 @@ const sheet: TalentSheet = {
     { fields: [{ node: skillC5 }] },
   ]),
   constellation6: ct.talentTem('constellation6', [
-    ct.fieldsTem('constellation6', {
+    ct.headerTem('constellation6', {
       teamBuff: true,
       canShow: equal(condAnchor, 'on', 1),
       fields: [
@@ -837,7 +832,7 @@ const sheet: TalentSheet = {
         },
       ],
     }),
-    ct.fieldsTem('constellation6', {
+    ct.headerTem('constellation6', {
       teamBuff: true,
       canShow: equal(condForm, 'guard', 1),
       fields: [
